@@ -10,7 +10,7 @@ function SocialGrowthSection() {
 
           <div className="relative overflow-hidden rounded-[28px] bg-white p-4 shadow-[0_20px_60px_rgba(0,0,0,0.08)] sm:p-6">
             <div className="flex aspect-4/3 items-center justify-center rounded-[22px] border border-dashed border-[#d9dfc7] bg-[#eef2e3] text-center">
-              <div>
+              <div className="">
                 <img
                   src={socialImage}
                   alt="Social media growth"

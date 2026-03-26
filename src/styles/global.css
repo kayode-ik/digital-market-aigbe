@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary-dark: #2B3B2B;
+  --color-primary: #3D4F3D;
+  --color-accent: #B8CF4B;
+  --color-accent-hover: #A5BB3D;
+  --color-olive: #6B7B3A;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  /* margin: 0; */
+  /* padding: 0; */
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  line-height: 1.6;
+  color: #374151;
+}
